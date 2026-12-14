@@ -224,3 +224,63 @@ footer {
 footer p {
     font-size: 14px;
 }
+
+/* Shopping Cart Design */
+
+#cart {
+    background-color: #fffaf2;
+}
+
+#cart h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    background: white;
+    max-width: 450px;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cart-item p {
+    color: #263b30;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+.cart-item button {
+    padding: 9px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.cart-item button:hover,
+#cart > button:hover {
+    background-color: #263b30;
+}
+
+#cart h3 {
+    margin: 25px;
+    color: #263b30;
+    font-size: 24px;
+}
+
+#cart > button {
+    background-color: #25D366;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 15px 25px;
+}
+
+#cart > button:hover {
+    background-color: #128C7E;
+}
+
