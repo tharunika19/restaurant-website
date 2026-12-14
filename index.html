@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Food Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>THE FOOD STUDIO</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Good Food. Great Moments.</h2>
+        <p>Welcome to The Food Studio</p>
+        <button onclick="showMessage()">Order Now</button>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We serve delicious food made with love and fresh ingredients.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+
+        <img
+            src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600"
+            alt="Delicious restaurant food"
+            width="300">
+
+        <div class="food-item">
+            <h3>🍕 Margherita Pizza</h3>
+            <p>₹199</p>
+        </div>
+
+        <div class="food-item">
+            <h3>🍔 Classic Burger</h3>
+            <p>₹149</p>
+        </div>
+
+        <div class="food-item">
+            <h3>🍝 White Sauce Pasta</h3>
+            <p>₹179</p>
+        </div>
+
+        <div class="food-item">
+            <h3>🥤 Fresh Lime Juice</h3>
+            <p>₹79</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you!</p>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="tel" placeholder="Your Phone Number" required>
+
+            <textarea placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <a href="https://wa.me/916369646218?text=Hello%20The%20Food%20Studio!%20I%20want%20to%20place%20an%20order."
+           target="_blank"
+           class="whatsapp-button">
+           Order on WhatsApp
+        </a>
+
+        <div class="restaurant-info">
+            <h3>Our Restaurant</h3>
+            <p>📍 Address: Chennai, Tamil Nadu</p>
+            <p>🕒 Opening Hours: 10 AM - 10 PM</p>
+            <p>📅 Open: Monday - Sunday</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 The Food Studio. All Rights Reserved.</p>
+<p>Made with ❤️ for Food Lovers</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
